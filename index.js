@@ -50,7 +50,7 @@ const chat = async () => {
     messages: messages,
     tools: tools,
   })
-
+  console.log(response,"RESPONSE")
   // The model may ask to use tools before it can answer, so keep going while it
   // does. Each round: run the tools it asked for, hand the results back, and
   // let it decide whether it needs anything else.
